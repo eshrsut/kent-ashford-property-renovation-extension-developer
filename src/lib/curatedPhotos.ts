@@ -83,6 +83,58 @@ export const curatedPhotos: Record<string, string[]> = {
     // Timber garden fence panel.
     "https://images.pexels.com/photos/9581510/pexels-photo-9581510.jpeg",
   ],
+  "windows-doors": [
+    // Fitting a window frame indoors.
+    "https://images.pexels.com/photos/5691531/pexels-photo-5691531.jpeg",
+  ],
+  conservatories: [
+    // Domestic glass conservatory interior, England.
+    "https://images.pexels.com/photos/31147900/pexels-photo-31147900.jpeg",
+  ],
+  "bathroom-fitting": [
+    // Fitted bathroom with bath and shower, Colchester, UK.
+    "https://images.pexels.com/photos/16849889/pexels-photo-16849889.jpeg",
+  ],
+  "carpentry-joinery": [
+    // Hand plane shaping a timber frame.
+    "https://images.pexels.com/photos/5691541/pexels-photo-5691541.jpeg",
+  ],
+  tiling: [
+    // Wall tiling in progress.
+    "https://images.pexels.com/photos/29181495/pexels-photo-29181495.jpeg",
+  ],
+  insulation: [
+    // Fitting loft/wall insulation batts between studs.
+    "https://images.pexels.com/photos/6124239/pexels-photo-6124239.jpeg",
+  ],
+  "architectural-services": [
+    // Architectural drawings/blueprints close-up.
+    "https://images.pexels.com/photos/4458200/pexels-photo-4458200.jpeg",
+  ],
+  "demolition-clearance": [
+    // Interior strip-out, stripped-back room.
+    "https://images.pexels.com/photos/804394/pexels-photo-804394.jpeg",
+  ],
+  conversions: [
+    // Room mid-renovation with bifold doors, could be a garage/basement conversion.
+    "https://images.pexels.com/photos/28184693/pexels-photo-28184693.jpeg",
+  ],
+  "loft-conversion": [
+    // Loft/dormer extension at dusk, London.
+    "https://images.pexels.com/photos/13491115/pexels-photo-13491115.jpeg",
+  ],
+  "painting-decorating": [
+    // Painting a wall with a roller.
+    "https://images.pexels.com/photos/7218579/pexels-photo-7218579.jpeg",
+  ],
+  plumbing: [
+    // Installing/fitting steel pipework.
+    "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg",
+  ],
+  "fascias-soffits-guttering": [
+    // Close-up of a house gutter.
+    "https://images.pexels.com/photos/20113440/pexels-photo-20113440.jpeg",
+  ],
 };
 
 export function curatedPhotosFor(topic: string): string[] {
