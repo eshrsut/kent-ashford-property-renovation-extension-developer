@@ -9,6 +9,7 @@ import { getServiceBySlug, services, servicesByDivision } from "@/data/services"
 import { getDivisionBySlug } from "@/data/divisions";
 import { projects } from "@/data/projects";
 import { resolveGallery } from "@/lib/resolvePhotos";
+import { curatedPhotos } from "@/lib/curatedPhotos";
 
 export function generateStaticParams() {
   return services.map((service) => ({ slug: service.slug }));
@@ -47,7 +48,10 @@ export default async function ServiceDetailPage({
     category: "services",
     slug: service.slug,
     alt: service.imagePrompt,
-    topic: service.division,
+    // A service-specific pool (e.g. fencing) takes priority over its
+    // division's general pool, since siblings in the same division can
+    // cover very different subject matter (e.g. roofing vs fencing).
+    topic: curatedPhotos[service.slug] ? service.slug : service.division,
     seed: `service-${service.slug}`,
   });
 

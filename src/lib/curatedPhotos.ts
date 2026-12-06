@@ -74,6 +74,15 @@ export const curatedPhotos: Record<string, string[]> = {
     // Ordinary 1930s semi-detached houses, Manchester, England.
     "https://images.pexels.com/photos/19601695/pexels-photo-19601695.jpeg",
   ],
+  // Service-specific pools: checked before the division-wide pool above,
+  // for services whose topic (e.g. fencing) wouldn't otherwise be
+  // represented by their division's general exterior/roofing photos.
+  fencing: [
+    // Weathered garden fence close-up, Greystoke, England.
+    "https://images.pexels.com/photos/17401394/pexels-photo-17401394.jpeg",
+    // Timber garden fence panel.
+    "https://images.pexels.com/photos/9581510/pexels-photo-9581510.jpeg",
+  ],
 };
 
 export function curatedPhotosFor(topic: string): string[] {
