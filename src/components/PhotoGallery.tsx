@@ -110,14 +110,6 @@ export default function PhotoGallery({
           </span>
         </button>
 
-        {isSample && (
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/85 to-transparent p-3">
-            <p className="text-[11px] font-medium uppercase tracking-wide text-amber-300">
-              Sample photo — replace
-            </p>
-          </div>
-        )}
-
         {hasMultiple && (
           <span className="pointer-events-none absolute right-2 top-2 rounded-full bg-black/60 px-2 py-0.5 text-xs font-medium text-white">
             {coverIndex + 1} / {photos.length}
