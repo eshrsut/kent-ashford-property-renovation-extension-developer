@@ -14,6 +14,12 @@ export const curatedPhotos: Record<string, string[]> = {
     "https://images.pexels.com/photos/37627331/pexels-photo-37627331.jpeg",
     // Terraced houses with clay pantile roofs, UK.
     "https://images.pexels.com/photos/39060800/pexels-photo-39060800.jpeg",
+    // Rooftops and chimney pots, Hastings, England.
+    "https://images.pexels.com/photos/11827651/pexels-photo-11827651.jpeg",
+    // Victorian rooftops, Bristol.
+    "https://images.pexels.com/photos/10286253/pexels-photo-10286253.jpeg",
+    // Roof vent pipe with lead flashing, Shaftesbury, England.
+    "https://images.pexels.com/photos/17203796/pexels-photo-17203796.jpeg",
   ],
   "building-structural": [
     "https://images.pexels.com/photos/9969055/pexels-photo-9969055.jpeg",
