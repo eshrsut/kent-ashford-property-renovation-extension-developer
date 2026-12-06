@@ -8,24 +8,21 @@
  */
 export const curatedPhotos: Record<string, string[]> = {
   "roofing-exterior": [
-    "https://images.pexels.com/photos/6628274/pexels-photo-6628274.jpeg",
     "https://images.pexels.com/photos/31763538/pexels-photo-31763538.jpeg",
     // Terraced houses with clay pantile roofs, UK.
     "https://images.pexels.com/photos/39060800/pexels-photo-39060800.jpeg",
     // Rooftops and chimney pots, Hastings, England.
     "https://images.pexels.com/photos/11827651/pexels-photo-11827651.jpeg",
-    // Victorian rooftops, Bristol.
-    "https://images.pexels.com/photos/10286253/pexels-photo-10286253.jpeg",
     // Roof vent pipe with lead flashing, Shaftesbury, England.
     "https://images.pexels.com/photos/17203796/pexels-photo-17203796.jpeg",
+    // Ordinary house chimney stack, Derby, England.
+    "https://images.pexels.com/photos/21854540/pexels-photo-21854540.jpeg",
   ],
   "building-structural": [
     // Ordinary 1930s semi-detached houses, Manchester, England.
     "https://images.pexels.com/photos/19601695/pexels-photo-19601695.jpeg",
     "https://images.pexels.com/photos/4692281/pexels-photo-4692281.jpeg",
     "https://images.pexels.com/photos/19688828/pexels-photo-19688828.jpeg",
-    // High-rise site in Wakefield, England.
-    "https://images.pexels.com/photos/9746797/pexels-photo-9746797.jpeg",
     // New-build red-brick housing development, Farnham, England.
     "https://images.pexels.com/photos/14078227/pexels-photo-14078227.jpeg",
   ],
@@ -76,8 +73,6 @@ export const curatedPhotos: Record<string, string[]> = {
     "https://images.pexels.com/photos/11935240/pexels-photo-11935240.jpeg",
     // Ordinary 1930s semi-detached houses, Manchester, England.
     "https://images.pexels.com/photos/19601695/pexels-photo-19601695.jpeg",
-    // Aerial view of an ordinary suburban terraced estate, Luton, England.
-    "https://images.pexels.com/photos/8314405/pexels-photo-8314405.jpeg",
   ],
 };
 
