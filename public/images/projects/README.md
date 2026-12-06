@@ -11,15 +11,16 @@ and visitors can click any photo to view it full-screen.
 
 | Project | Filename to use |
 |---|---|
-| Rear Kitchen Extension, Ashford | `ashford-rear-extension.jpg` |
-| Dormer Loft Conversion, Canterbury | `canterbury-loft-conversion.jpg` |
-| New Build Family Home, Folkestone | `folkestone-new-build.jpg` |
-| Full Period Property Renovation, Maidstone | `maidstone-full-renovation.jpg` |
-| Exterior Repaint & Render, Whitstable | `whitstable-exterior-repaint.jpg` |
-| Engineered Wood Flooring Install, Bromley | `bromley-flooring-install.jpg` |
-| Full Kitchen Refit, Dover | `dover-kitchen-fitting.jpg` |
-| Boiler & Central Heating Upgrade, Dartford | `dartford-central-heating.jpg` |
-| Rental Property Maintenance Contract, Croydon | `croydon-handyman-maintenance.jpg` |
+| Garden Patio Replacement, Ashford | `ashford-patio-paving.jpg` (real photos uploaded) |
+| Block Paving Driveway, Ashford | `ashford-block-paving.jpg` (real photos uploaded) |
+| Slate Re-Roof with Dormer, Dover | `dover-slate-roofing.jpg` (real photos uploaded) |
+| Listed Building Groundworks, Dover | `dover-listed-building-groundworks.jpg` (real photos uploaded) |
+
+Only real, completed jobs with genuine photos belong in `src/data/projects.ts` —
+don't add an entry here with an invented title/summary and a stock sample
+photo behind it. A project listing makes a specific claim ("we did this job,
+at this address"), so it needs a real photo to back that claim, unlike a
+service page's generic sample photo.
 
 Tips:
 - Landscape orientation, roughly 1200×900px or larger, works best.
