@@ -10,8 +10,6 @@ export const curatedPhotos: Record<string, string[]> = {
   "roofing-exterior": [
     "https://images.pexels.com/photos/6628274/pexels-photo-6628274.jpeg",
     "https://images.pexels.com/photos/31763538/pexels-photo-31763538.jpeg",
-    // Cotswold stone cottage re-roofing, England.
-    "https://images.pexels.com/photos/37627331/pexels-photo-37627331.jpeg",
     // Terraced houses with clay pantile roofs, UK.
     "https://images.pexels.com/photos/39060800/pexels-photo-39060800.jpeg",
     // Rooftops and chimney pots, Hastings, England.
@@ -22,7 +20,8 @@ export const curatedPhotos: Record<string, string[]> = {
     "https://images.pexels.com/photos/17203796/pexels-photo-17203796.jpeg",
   ],
   "building-structural": [
-    "https://images.pexels.com/photos/9969055/pexels-photo-9969055.jpeg",
+    // Ordinary 1930s semi-detached houses, Manchester, England.
+    "https://images.pexels.com/photos/19601695/pexels-photo-19601695.jpeg",
     "https://images.pexels.com/photos/4692281/pexels-photo-4692281.jpeg",
     "https://images.pexels.com/photos/19688828/pexels-photo-19688828.jpeg",
     // High-rise site in Wakefield, England.
@@ -63,20 +62,22 @@ export const curatedPhotos: Record<string, string[]> = {
   // varied per town (see resolvePhotos.ts) so nearby town pages don't all
   // show the same single image.
   areas: [
-    // Contemporary new-build house, Poole.
-    "https://images.pexels.com/photos/323776/pexels-photo-323776.jpeg",
-    // Tudor-style home, Oxford.
-    "https://images.pexels.com/photos/37978204/pexels-photo-37978204.jpeg",
     // Victorian terraced houses, Oxford.
     "https://images.pexels.com/photos/35402056/pexels-photo-35402056.jpeg",
-    // Cotswold stone cottage, rural England.
-    "https://images.pexels.com/photos/33137596/pexels-photo-33137596.jpeg",
     // Loft/dormer extension at dusk, London.
     "https://images.pexels.com/photos/13491115/pexels-photo-13491115.jpeg",
-    // Cotswold stone buildings, England.
-    "https://images.pexels.com/photos/28111458/pexels-photo-28111458.jpeg",
-    // Tudor-style red brick terrace, England.
+    // Red brick terrace, England.
     "https://images.pexels.com/photos/27094334/pexels-photo-27094334.jpeg",
+    // Ordinary new-build suburban street, Farnham, England.
+    "https://images.pexels.com/photos/14078215/pexels-photo-14078215.jpeg",
+    // Ordinary 1930s semi-detached houses, Canterbury, England.
+    "https://images.pexels.com/photos/36270789/pexels-photo-36270789.jpeg",
+    // Victorian terrace by a park, Bristol, England.
+    "https://images.pexels.com/photos/11935240/pexels-photo-11935240.jpeg",
+    // Ordinary 1930s semi-detached houses, Manchester, England.
+    "https://images.pexels.com/photos/19601695/pexels-photo-19601695.jpeg",
+    // Aerial view of an ordinary suburban terraced estate, Luton, England.
+    "https://images.pexels.com/photos/8314405/pexels-photo-8314405.jpeg",
   ],
 };
 
